@@ -1,0 +1,74 @@
+{
+  "seed": 42,
+  "input": 684,
+  "exclusion_reasons": {
+    "near": 3,
+    "exact": 2
+  },
+  "excluded": 5,
+  "candidates": 679,
+  "pairs": 4074,
+  "mean_filtered_tokens": 296.5,
+  "empty_sections": {
+    "skills": 0,
+    "experience": 0,
+    "education": 3,
+    "other": 0
+  },
+  "job_words": {
+    "J1": 200,
+    "J2": 200,
+    "J3": 200,
+    "J4": 200,
+    "J5": 200,
+    "J6": 200
+  },
+  "train": {
+    "candidates": 474,
+    "families": {
+      "HR": 76,
+      "INFORMATION-TECHNOLOGY": 83,
+      "TEACHER": 71,
+      "SALES": 80,
+      "FINANCE": 81,
+      "ACCOUNTANT": 83
+    },
+    "cv_vocabulary": 563,
+    "labels": {
+      "0": 2370,
+      "1": 474
+    }
+  },
+  "validation": {
+    "candidates": 104,
+    "families": {
+      "HR": 17,
+      "INFORMATION-TECHNOLOGY": 18,
+      "TEACHER": 16,
+      "SALES": 18,
+      "FINANCE": 18,
+      "ACCOUNTANT": 17
+    },
+    "cv_vocabulary": 547,
+    "labels": {
+      "0": 520,
+      "1": 104
+    }
+  },
+  "test": {
+    "candidates": 101,
+    "families": {
+      "HR": 16,
+      "INFORMATION-TECHNOLOGY": 18,
+      "TEACHER": 15,
+      "SALES": 17,
+      "FINANCE": 17,
+      "ACCOUNTANT": 18
+    },
+    "cv_vocabulary": 546,
+    "labels": {
+      "0": 505,
+      "1": 101
+    }
+  }
+}
