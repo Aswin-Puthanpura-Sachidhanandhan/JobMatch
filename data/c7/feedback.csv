@@ -1,0 +1,401 @@
+group,split,text,label
+4,train,I kept getting interrupted during the final meeting.,-1
+5,train,"I was excited about the phone screen, but the team made me uncomfortable.",-1
+32,train,The response to my request for a later slot was late and unhelpful.,-1
+23,train,I had to chase three people about the next step.,-1
+27,train,The explanation of the training period was not helpful.,-1
+36,train,The instructions for the written test were confusing and incomplete.,-1
+22,train,They confirmed the next step promptly.,1
+1,validation,I felt welcome during the final meeting.,1
+11,train,The careers page was difficult to use on my phone.,-1
+13,train,The application form loaded quickly every time.,1
+15,test,I got stuck on the candidate portal and support never responded.,-1
+21,train,I received a clear update about the decision date.,1
+18,test,I never received the promised advice about improving my coding exercise.,-1
+24,train,I was frustrated they changed the interview time without warning.,-1
+39,validation,I had no technical issues during the timed assessment.,1
+17,train,I was disappointed by the lack of comments on my presentation.,-1
+20,train,"Even though I passed, the notes on my case study were confusing.",-1
+17,train,I appreciated the detailed comments on my presentation.,1
+20,train,"Even though I was rejected, the notes on my case study helped me.",1
+15,test,"I got stuck on the candidate portal, but support fixed it quickly.",1
+12,train,I had constant trouble using the application form.,-1
+4,train,Nobody interrupted me during the technical interview.,1
+17,train,I appreciated the detailed comments on my work sample.,1
+9,test,The team lead ignored my concerns and spoke over me.,-1
+2,test,The questions in the phone screen were unfair and confusing.,-1
+36,train,The instructions for the online quiz were confusing and incomplete.,-1
+16,test,The feedback on my coding exercise was specific and useful.,1
+15,test,I got stuck on the booking page and support never responded.,-1
+40,train,The online quiz was challenging and unfair.,-1
+7,validation,The recruiter never replied when I asked for help.,-1
+11,train,The application form was easy to use on my phone.,1
+1,validation,I felt welcome during the technical interview.,1
+1,validation,I felt unwelcome during the final meeting.,-1
+9,test,The team lead listened carefully and treated me with respect.,1
+6,validation,The hiring manager was patient with my questions.,1
+35,train,I did not feel judged for making my request for a later slot.,1
+25,train,My question about the start date was answered within minutes.,1
+35,train,I did not feel judged for making my request to reschedule.,1
+29,train,I got a clear answer when I asked about the salary range.,1
+27,train,The explanation of the remote work policy was not helpful.,-1
+31,train,They handled my request to reschedule with care.,1
+1,validation,I felt welcome during the panel interview.,1
+6,validation,The team lead was impatient with my questions.,-1
+36,train,The instructions for the practical task were clear and concise.,1
+21,train,I received conflicting updates about the start date.,-1
+18,test,I received helpful advice about improving my case study.,1
+17,train,I appreciated the detailed comments on my coding exercise.,1
+39,validation,I had no technical issues during the practical task.,1
+8,test,I was frustrated by how poorly the interviewer explained the process.,-1
+31,train,They handled my request for a video call with care.,1
+18,test,I never received the promised advice about improving my case study.,-1
+10,train,The hiring manager did not pressure me into a decision.,1
+27,train,The explanation of the travel requirement was helpful.,1
+38,train,The time limit for the group exercise was reasonable.,1
+3,validation,I was rushed through every answer during the phone screen.,-1
+5,train,"I was excited about the technical interview, but the team made me uncomfortable.",-1
+20,train,"Even though I was rejected, the notes on my work sample helped me.",1
+16,test,The feedback on my case study was specific and useful.,1
+22,train,They confirmed the decision date promptly.,1
+37,train,I found the online quiz relevant to the job.,1
+10,train,The interviewer did not pressure me into a decision.,1
+18,test,I never received the promised advice about improving my writing task.,-1
+31,train,They dismissed my accessibility request without explanation.,-1
+39,validation,I had repeated technical issues during the online quiz.,-1
+22,train,They did not confirm the meeting location as promised.,-1
+40,train,The group exercise was challenging and unfair.,-1
+13,train,The assessment site kept freezing and losing my progress.,-1
+28,validation,What they told me about the remote work policy contradicted the advert.,-1
+39,validation,I had repeated technical issues during the practical task.,-1
+20,train,"Even though I was rejected, the notes on my writing task helped me.",1
+23,train,I had to chase three people about the decision date.,-1
+10,train,The coordinator did not pressure me into a decision.,1
+7,validation,The team lead never replied when I asked for help.,-1
+23,train,I never had to chase anyone about the decision date.,1
+13,train,The careers page kept freezing and losing my progress.,-1
+36,train,The instructions for the timed assessment were clear and concise.,1
+14,train,It was not clear what to do next on the booking page.,-1
+37,train,I found the practical task unrelated to the job.,-1
+36,train,The instructions for the practical task were confusing and incomplete.,-1
+5,train,"I was nervous about the technical interview, but the team put me at ease.",1
+16,test,The feedback on my presentation was vague and useless.,-1
+16,test,The feedback on my work sample was vague and useless.,-1
+27,train,The explanation of the salary range was not helpful.,-1
+40,train,The timed assessment was challenging and unfair.,-1
+7,validation,The team lead replied promptly when I asked for help.,1
+16,test,The feedback on my writing task was specific and useful.,1
+26,train,They hid the details about the training period until the last minute.,-1
+21,train,I received conflicting updates about the meeting location.,-1
+32,train,The response to my request for a later slot was quick and helpful.,1
+10,train,The hiring manager pressured me to decide immediately.,-1
+23,train,I had to chase three people about the meeting location.,-1
+28,validation,What they told me about the shift pattern matched the advert.,1
+29,train,I got a vague answer when I asked about the salary range.,-1
+30,train,I appreciated the transparency around the shift pattern.,1
+4,train,Nobody interrupted me during the video interview.,1
+28,validation,What they told me about the remote work policy matched the advert.,1
+21,train,I received conflicting updates about the decision date.,-1
+40,train,The practical task was challenging and unfair.,-1
+6,validation,The recruiter was patient with my questions.,1
+36,train,The instructions for the written test were clear and concise.,1
+29,train,I got a clear answer when I asked about the remote work policy.,1
+11,train,The assessment site was easy to use on my phone.,1
+29,train,I got a clear answer when I asked about the training period.,1
+9,test,The coordinator ignored my concerns and spoke over me.,-1
+3,validation,I had enough time to answer during the final meeting.,1
+22,train,They confirmed the interview time promptly.,1
+25,train,My question about the interview time was answered within minutes.,1
+7,validation,The interviewer replied promptly when I asked for help.,1
+18,test,I never received the promised advice about improving my presentation.,-1
+15,test,I got stuck on the careers page and support never responded.,-1
+39,validation,I had no technical issues during the group exercise.,1
+6,validation,The hiring manager was impatient with my questions.,-1
+2,test,The questions in the phone screen were fair and relevant.,1
+25,train,My question about the meeting location was ignored for weeks.,-1
+24,train,I was frustrated they changed the start date without warning.,-1
+33,train,I was pleased that my request for a video call was taken seriously.,1
+8,test,I appreciated how clearly the coordinator explained the process.,1
+4,train,I kept getting interrupted during the phone screen.,-1
+8,test,I appreciated how clearly the hiring manager explained the process.,1
+18,test,I received helpful advice about improving my work sample.,1
+14,train,It was not clear what to do next on the careers page.,-1
+25,train,My question about the decision date was ignored for weeks.,-1
+24,train,I was pleased they checked with me before changing the decision date.,1
+31,train,They dismissed my request for a video call without explanation.,-1
+19,train,Their review of my coding exercise felt fair.,1
+23,train,I never had to chase anyone about the interview time.,1
+8,test,I appreciated how clearly the interviewer explained the process.,1
+23,train,I had to chase three people about the interview time.,-1
+5,train,"I was excited about the final meeting, but the team made me uncomfortable.",-1
+3,validation,I had enough time to answer during the phone screen.,1
+14,train,It was clear what to do next on the application form.,1
+30,train,I appreciated the transparency around the training period.,1
+27,train,The explanation of the travel requirement was not helpful.,-1
+31,train,They dismissed my request to reschedule without explanation.,-1
+27,train,The explanation of the remote work policy was helpful.,1
+37,train,I found the group exercise relevant to the job.,1
+17,train,I was disappointed by the lack of comments on my case study.,-1
+30,train,I was disappointed by the lack of transparency around the salary range.,-1
+16,test,The feedback on my coding exercise was vague and useless.,-1
+19,train,Their review of my case study felt fair.,1
+2,test,The questions in the technical interview were fair and relevant.,1
+6,validation,The coordinator was impatient with my questions.,-1
+8,test,I was frustrated by how poorly the coordinator explained the process.,-1
+19,train,Their review of my work sample felt fair.,1
+4,train,I kept getting interrupted during the video interview.,-1
+16,test,The feedback on my case study was vague and useless.,-1
+38,train,The time limit for the written test was unreasonable.,-1
+36,train,The instructions for the online quiz were clear and concise.,1
+37,train,I found the written test unrelated to the job.,-1
+38,train,The time limit for the group exercise was unreasonable.,-1
+7,validation,The interviewer never replied when I asked for help.,-1
+10,train,The team lead pressured me to decide immediately.,-1
+33,train,I was pleased that my request for a later slot was taken seriously.,1
+10,train,The interviewer pressured me to decide immediately.,-1
+23,train,I never had to chase anyone about the next step.,1
+20,train,"Even though I was rejected, the notes on my presentation helped me.",1
+25,train,My question about the meeting location was answered within minutes.,1
+22,train,They confirmed the start date promptly.,1
+27,train,The explanation of the training period was helpful.,1
+22,train,They did not confirm the start date as promised.,-1
+34,train,They found a good solution after my accessibility request.,1
+5,train,"I was nervous about the panel interview, but the team put me at ease.",1
+36,train,The instructions for the group exercise were clear and concise.,1
+38,train,The time limit for the timed assessment was unreasonable.,-1
+1,validation,I felt unwelcome during the panel interview.,-1
+22,train,They did not confirm the interview time as promised.,-1
+25,train,My question about the next step was answered within minutes.,1
+2,test,The questions in the panel interview were fair and relevant.,1
+19,train,Their review of my writing task did not feel fair.,-1
+15,test,"I got stuck on the application form, but support fixed it quickly.",1
+12,train,I had constant trouble using the booking page.,-1
+2,test,The questions in the video interview were unfair and confusing.,-1
+27,train,The explanation of the shift pattern was not helpful.,-1
+12,train,I had no trouble using the careers page.,1
+22,train,They did not confirm the next step as promised.,-1
+32,train,The response to my accessibility request was late and unhelpful.,-1
+31,train,They handled my request for a later slot with care.,1
+27,train,The explanation of the shift pattern was helpful.,1
+12,train,I had no trouble using the candidate portal.,1
+34,train,They made things more difficult after my request for written instructions.,-1
+21,train,I received conflicting updates about the interview time.,-1
+5,train,"I was excited about the video interview, but the team made me uncomfortable.",-1
+26,train,They were honest about the travel requirement from the start.,1
+3,validation,I was rushed through every answer during the final meeting.,-1
+34,train,They found a good solution after my request to reschedule.,1
+11,train,The booking page was difficult to use on my phone.,-1
+23,train,I had to chase three people about the start date.,-1
+3,validation,I was rushed through every answer during the technical interview.,-1
+30,train,I was disappointed by the lack of transparency around the training period.,-1
+17,train,I was disappointed by the lack of comments on my writing task.,-1
+18,test,I received helpful advice about improving my presentation.,1
+2,test,The questions in the panel interview were unfair and confusing.,-1
+26,train,They hid the details about the salary range until the last minute.,-1
+38,train,The time limit for the online quiz was reasonable.,1
+11,train,The candidate portal was difficult to use on my phone.,-1
+34,train,They made things more difficult after my accessibility request.,-1
+10,train,The recruiter did not pressure me into a decision.,1
+12,train,I had no trouble using the application form.,1
+17,train,I appreciated the detailed comments on my case study.,1
+32,train,The response to my request for written instructions was late and unhelpful.,-1
+32,train,The response to my accessibility request was quick and helpful.,1
+5,train,"I was nervous about the video interview, but the team put me at ease.",1
+11,train,The candidate portal was easy to use on my phone.,1
+21,train,I received a clear update about the meeting location.,1
+21,train,I received a clear update about the interview time.,1
+7,validation,The hiring manager replied promptly when I asked for help.,1
+13,train,The application form kept freezing and losing my progress.,-1
+15,test,I got stuck on the assessment site and support never responded.,-1
+15,test,"I got stuck on the assessment site, but support fixed it quickly.",1
+31,train,They handled my accessibility request with care.,1
+38,train,The time limit for the timed assessment was reasonable.,1
+26,train,They hid the details about the shift pattern until the last minute.,-1
+29,train,I got a clear answer when I asked about the travel requirement.,1
+13,train,The candidate portal loaded quickly every time.,1
+25,train,My question about the next step was ignored for weeks.,-1
+35,train,I did not feel judged for making my request for written instructions.,1
+7,validation,The recruiter replied promptly when I asked for help.,1
+14,train,It was not clear what to do next on the application form.,-1
+23,train,I never had to chase anyone about the meeting location.,1
+26,train,They were honest about the remote work policy from the start.,1
+1,validation,I felt welcome during the video interview.,1
+2,test,The questions in the final meeting were unfair and confusing.,-1
+25,train,My question about the interview time was ignored for weeks.,-1
+2,test,The questions in the technical interview were unfair and confusing.,-1
+34,train,They made things more difficult after my request for a later slot.,-1
+37,train,I found the online quiz unrelated to the job.,-1
+2,test,The questions in the video interview were fair and relevant.,1
+29,train,I got a vague answer when I asked about the remote work policy.,-1
+36,train,The instructions for the group exercise were confusing and incomplete.,-1
+34,train,They found a good solution after my request for a video call.,1
+33,train,I was pleased that my request to reschedule was taken seriously.,1
+15,test,I got stuck on the application form and support never responded.,-1
+30,train,I was disappointed by the lack of transparency around the shift pattern.,-1
+33,train,I was pleased that my accessibility request was taken seriously.,1
+9,test,The interviewer listened carefully and treated me with respect.,1
+35,train,I did not feel judged for making my accessibility request.,1
+28,validation,What they told me about the training period contradicted the advert.,-1
+40,train,The written test was challenging and unfair.,-1
+4,train,Nobody interrupted me during the phone screen.,1
+12,train,I had constant trouble using the candidate portal.,-1
+14,train,It was clear what to do next on the booking page.,1
+24,train,I was pleased they checked with me before changing the interview time.,1
+32,train,The response to my request for a video call was late and unhelpful.,-1
+10,train,The coordinator pressured me to decide immediately.,-1
+35,train,I felt judged for making my request for a later slot.,-1
+18,test,I never received the promised advice about improving my work sample.,-1
+11,train,The booking page was easy to use on my phone.,1
+8,test,I was frustrated by how poorly the team lead explained the process.,-1
+19,train,Their review of my presentation felt fair.,1
+40,train,The online quiz was challenging but fair.,1
+40,train,The timed assessment was challenging but fair.,1
+37,train,I found the timed assessment relevant to the job.,1
+40,train,The written test was challenging but fair.,1
+39,validation,I had repeated technical issues during the written test.,-1
+24,train,I was frustrated they changed the meeting location without warning.,-1
+34,train,They found a good solution after my request for a later slot.,1
+31,train,They handled my request for written instructions with care.,1
+33,train,I was pleased that my request for written instructions was taken seriously.,1
+9,test,The coordinator listened carefully and treated me with respect.,1
+25,train,My question about the start date was ignored for weeks.,-1
+7,validation,The coordinator never replied when I asked for help.,-1
+7,validation,The coordinator replied promptly when I asked for help.,1
+39,validation,I had no technical issues during the written test.,1
+25,train,My question about the decision date was answered within minutes.,1
+5,train,"I was excited about the panel interview, but the team made me uncomfortable.",-1
+38,train,The time limit for the online quiz was unreasonable.,-1
+13,train,The booking page kept freezing and losing my progress.,-1
+3,validation,I was rushed through every answer during the video interview.,-1
+13,train,The booking page loaded quickly every time.,1
+16,test,The feedback on my writing task was vague and useless.,-1
+32,train,The response to my request for written instructions was quick and helpful.,1
+30,train,I appreciated the transparency around the travel requirement.,1
+1,validation,I felt unwelcome during the video interview.,-1
+26,train,They were honest about the salary range from the start.,1
+17,train,I was disappointed by the lack of comments on my coding exercise.,-1
+1,validation,I felt welcome during the phone screen.,1
+28,validation,What they told me about the salary range contradicted the advert.,-1
+28,validation,What they told me about the training period matched the advert.,1
+9,test,The hiring manager listened carefully and treated me with respect.,1
+20,train,"Even though I passed, the notes on my work sample were confusing.",-1
+32,train,The response to my request to reschedule was quick and helpful.,1
+11,train,The application form was difficult to use on my phone.,-1
+35,train,I felt judged for making my request for a video call.,-1
+16,test,The feedback on my presentation was specific and useful.,1
+6,validation,The coordinator was patient with my questions.,1
+26,train,They hid the details about the remote work policy until the last minute.,-1
+10,train,The recruiter pressured me to decide immediately.,-1
+26,train,They were honest about the training period from the start.,1
+33,train,I was upset that my accessibility request was ignored.,-1
+1,validation,I felt unwelcome during the phone screen.,-1
+38,train,The time limit for the written test was reasonable.,1
+9,test,The recruiter listened carefully and treated me with respect.,1
+23,train,I never had to chase anyone about the start date.,1
+39,validation,I had repeated technical issues during the group exercise.,-1
+6,validation,The interviewer was impatient with my questions.,-1
+18,test,I received helpful advice about improving my coding exercise.,1
+37,train,I found the practical task relevant to the job.,1
+40,train,The practical task was challenging but fair.,1
+6,validation,The team lead was patient with my questions.,1
+1,validation,I felt unwelcome during the technical interview.,-1
+29,train,I got a vague answer when I asked about the shift pattern.,-1
+13,train,The careers page loaded quickly every time.,1
+28,validation,What they told me about the salary range matched the advert.,1
+24,train,I was frustrated they changed the decision date without warning.,-1
+20,train,"Even though I passed, the notes on my coding exercise were confusing.",-1
+20,train,"Even though I passed, the notes on my writing task were confusing.",-1
+4,train,Nobody interrupted me during the panel interview.,1
+31,train,They dismissed my request for a later slot without explanation.,-1
+22,train,They confirmed the meeting location promptly.,1
+9,test,The recruiter ignored my concerns and spoke over me.,-1
+8,test,I appreciated how clearly the team lead explained the process.,1
+6,validation,The interviewer was patient with my questions.,1
+3,validation,I had enough time to answer during the technical interview.,1
+5,train,"I was nervous about the final meeting, but the team put me at ease.",1
+26,train,They were honest about the shift pattern from the start.,1
+27,train,The explanation of the salary range was helpful.,1
+8,test,I appreciated how clearly the recruiter explained the process.,1
+35,train,I did not feel judged for making my request for a video call.,1
+39,validation,I had no technical issues during the online quiz.,1
+21,train,I received a clear update about the next step.,1
+30,train,I appreciated the transparency around the remote work policy.,1
+22,train,They did not confirm the decision date as promised.,-1
+30,train,I was disappointed by the lack of transparency around the remote work policy.,-1
+14,train,It was clear what to do next on the candidate portal.,1
+28,validation,What they told me about the travel requirement contradicted the advert.,-1
+29,train,I got a vague answer when I asked about the training period.,-1
+13,train,The assessment site loaded quickly every time.,1
+8,test,I was frustrated by how poorly the recruiter explained the process.,-1
+40,train,The group exercise was challenging but fair.,1
+8,test,I was frustrated by how poorly the hiring manager explained the process.,-1
+24,train,I was pleased they checked with me before changing the next step.,1
+33,train,I was upset that my request for written instructions was ignored.,-1
+21,train,I received a clear update about the start date.,1
+26,train,They hid the details about the travel requirement until the last minute.,-1
+34,train,They made things more difficult after my request for a video call.,-1
+35,train,I felt judged for making my request to reschedule.,-1
+30,train,I appreciated the transparency around the salary range.,1
+11,train,The careers page was easy to use on my phone.,1
+4,train,I kept getting interrupted during the panel interview.,-1
+14,train,It was not clear what to do next on the assessment site.,-1
+21,train,I received conflicting updates about the next step.,-1
+17,train,I was disappointed by the lack of comments on my work sample.,-1
+2,test,The questions in the final meeting were fair and relevant.,1
+12,train,I had constant trouble using the assessment site.,-1
+3,validation,I had enough time to answer during the video interview.,1
+17,train,I appreciated the detailed comments on my writing task.,1
+12,train,I had no trouble using the booking page.,1
+29,train,I got a vague answer when I asked about the travel requirement.,-1
+33,train,I was upset that my request for a video call was ignored.,-1
+14,train,It was clear what to do next on the careers page.,1
+38,train,The time limit for the practical task was reasonable.,1
+24,train,I was pleased they checked with me before changing the meeting location.,1
+37,train,I found the group exercise unrelated to the job.,-1
+13,train,The candidate portal kept freezing and losing my progress.,-1
+28,validation,What they told me about the shift pattern contradicted the advert.,-1
+9,test,The interviewer ignored my concerns and spoke over me.,-1
+37,train,I found the timed assessment unrelated to the job.,-1
+32,train,The response to my request to reschedule was late and unhelpful.,-1
+4,train,Nobody interrupted me during the final meeting.,1
+34,train,They made things more difficult after my request to reschedule.,-1
+35,train,I felt judged for making my request for written instructions.,-1
+36,train,The instructions for the timed assessment were confusing and incomplete.,-1
+14,train,It was clear what to do next on the assessment site.,1
+35,train,I felt judged for making my accessibility request.,-1
+11,train,The assessment site was difficult to use on my phone.,-1
+19,train,Their review of my work sample did not feel fair.,-1
+19,train,Their review of my case study did not feel fair.,-1
+9,test,The hiring manager ignored my concerns and spoke over me.,-1
+19,train,Their review of my writing task felt fair.,1
+33,train,I was upset that my request for a later slot was ignored.,-1
+24,train,I was pleased they checked with me before changing the start date.,1
+15,test,"I got stuck on the booking page, but support fixed it quickly.",1
+20,train,"Even though I was rejected, the notes on my coding exercise helped me.",1
+6,validation,The recruiter was impatient with my questions.,-1
+12,train,I had constant trouble using the careers page.,-1
+39,validation,I had repeated technical issues during the timed assessment.,-1
+15,test,"I got stuck on the careers page, but support fixed it quickly.",1
+12,train,I had no trouble using the assessment site.,1
+34,train,They found a good solution after my request for written instructions.,1
+3,validation,I was rushed through every answer during the panel interview.,-1
+4,train,I kept getting interrupted during the technical interview.,-1
+37,train,I found the written test relevant to the job.,1
+10,train,The team lead did not pressure me into a decision.,1
+30,train,I was disappointed by the lack of transparency around the travel requirement.,-1
+19,train,Their review of my coding exercise did not feel fair.,-1
+32,train,The response to my request for a video call was quick and helpful.,1
+33,train,I was upset that my request to reschedule was ignored.,-1
+16,test,The feedback on my work sample was specific and useful.,1
+29,train,I got a clear answer when I asked about the shift pattern.,1
+5,train,"I was nervous about the phone screen, but the team put me at ease.",1
+20,train,"Even though I passed, the notes on my presentation were confusing.",-1
+7,validation,The hiring manager never replied when I asked for help.,-1
+28,validation,What they told me about the travel requirement matched the advert.,1
+24,train,I was frustrated they changed the next step without warning.,-1
+38,train,The time limit for the practical task was unreasonable.,-1
+3,validation,I had enough time to answer during the panel interview.,1
+14,train,It was not clear what to do next on the candidate portal.,-1
+31,train,They dismissed my request for written instructions without explanation.,-1
+18,test,I received helpful advice about improving my writing task.,1
+19,train,Their review of my presentation did not feel fair.,-1

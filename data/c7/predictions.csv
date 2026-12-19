@@ -1,0 +1,241 @@
+model,group,split,text,label,prediction,error
+TF-IDF SVM,15,test,I got stuck on the candidate portal and support never responded.,-1,-1,0
+TF-IDF SVM,18,test,I never received the promised advice about improving my coding exercise.,-1,-1,0
+TF-IDF SVM,15,test,"I got stuck on the candidate portal, but support fixed it quickly.",1,1,0
+TF-IDF SVM,9,test,The team lead ignored my concerns and spoke over me.,-1,-1,0
+TF-IDF SVM,2,test,The questions in the phone screen were unfair and confusing.,-1,-1,0
+TF-IDF SVM,16,test,The feedback on my coding exercise was specific and useful.,1,-1,1
+TF-IDF SVM,15,test,I got stuck on the booking page and support never responded.,-1,-1,0
+TF-IDF SVM,9,test,The team lead listened carefully and treated me with respect.,1,1,0
+TF-IDF SVM,18,test,I received helpful advice about improving my case study.,1,-1,1
+TF-IDF SVM,8,test,I was frustrated by how poorly the interviewer explained the process.,-1,-1,0
+TF-IDF SVM,18,test,I never received the promised advice about improving my case study.,-1,-1,0
+TF-IDF SVM,16,test,The feedback on my case study was specific and useful.,1,-1,1
+TF-IDF SVM,18,test,I never received the promised advice about improving my writing task.,-1,-1,0
+TF-IDF SVM,16,test,The feedback on my presentation was vague and useless.,-1,-1,0
+TF-IDF SVM,16,test,The feedback on my work sample was vague and useless.,-1,-1,0
+TF-IDF SVM,16,test,The feedback on my writing task was specific and useful.,1,-1,1
+TF-IDF SVM,9,test,The coordinator ignored my concerns and spoke over me.,-1,-1,0
+TF-IDF SVM,18,test,I never received the promised advice about improving my presentation.,-1,1,1
+TF-IDF SVM,15,test,I got stuck on the careers page and support never responded.,-1,-1,0
+TF-IDF SVM,2,test,The questions in the phone screen were fair and relevant.,1,-1,1
+TF-IDF SVM,8,test,I appreciated how clearly the coordinator explained the process.,1,1,0
+TF-IDF SVM,8,test,I appreciated how clearly the hiring manager explained the process.,1,1,0
+TF-IDF SVM,18,test,I received helpful advice about improving my work sample.,1,-1,1
+TF-IDF SVM,8,test,I appreciated how clearly the interviewer explained the process.,1,1,0
+TF-IDF SVM,16,test,The feedback on my coding exercise was vague and useless.,-1,-1,0
+TF-IDF SVM,2,test,The questions in the technical interview were fair and relevant.,1,1,0
+TF-IDF SVM,8,test,I was frustrated by how poorly the coordinator explained the process.,-1,-1,0
+TF-IDF SVM,16,test,The feedback on my case study was vague and useless.,-1,-1,0
+TF-IDF SVM,2,test,The questions in the panel interview were fair and relevant.,1,1,0
+TF-IDF SVM,15,test,"I got stuck on the application form, but support fixed it quickly.",1,1,0
+TF-IDF SVM,2,test,The questions in the video interview were unfair and confusing.,-1,-1,0
+TF-IDF SVM,18,test,I received helpful advice about improving my presentation.,1,1,0
+TF-IDF SVM,2,test,The questions in the panel interview were unfair and confusing.,-1,-1,0
+TF-IDF SVM,15,test,I got stuck on the assessment site and support never responded.,-1,-1,0
+TF-IDF SVM,15,test,"I got stuck on the assessment site, but support fixed it quickly.",1,1,0
+TF-IDF SVM,2,test,The questions in the final meeting were unfair and confusing.,-1,-1,0
+TF-IDF SVM,2,test,The questions in the technical interview were unfair and confusing.,-1,-1,0
+TF-IDF SVM,2,test,The questions in the video interview were fair and relevant.,1,1,0
+TF-IDF SVM,15,test,I got stuck on the application form and support never responded.,-1,-1,0
+TF-IDF SVM,9,test,The interviewer listened carefully and treated me with respect.,1,1,0
+TF-IDF SVM,18,test,I never received the promised advice about improving my work sample.,-1,-1,0
+TF-IDF SVM,8,test,I was frustrated by how poorly the team lead explained the process.,-1,-1,0
+TF-IDF SVM,9,test,The coordinator listened carefully and treated me with respect.,1,1,0
+TF-IDF SVM,16,test,The feedback on my writing task was vague and useless.,-1,-1,0
+TF-IDF SVM,9,test,The hiring manager listened carefully and treated me with respect.,1,1,0
+TF-IDF SVM,16,test,The feedback on my presentation was specific and useful.,1,-1,1
+TF-IDF SVM,9,test,The recruiter listened carefully and treated me with respect.,1,1,0
+TF-IDF SVM,18,test,I received helpful advice about improving my coding exercise.,1,-1,1
+TF-IDF SVM,9,test,The recruiter ignored my concerns and spoke over me.,-1,-1,0
+TF-IDF SVM,8,test,I appreciated how clearly the team lead explained the process.,1,1,0
+TF-IDF SVM,8,test,I appreciated how clearly the recruiter explained the process.,1,1,0
+TF-IDF SVM,8,test,I was frustrated by how poorly the recruiter explained the process.,-1,-1,0
+TF-IDF SVM,8,test,I was frustrated by how poorly the hiring manager explained the process.,-1,-1,0
+TF-IDF SVM,2,test,The questions in the final meeting were fair and relevant.,1,-1,1
+TF-IDF SVM,9,test,The interviewer ignored my concerns and spoke over me.,-1,-1,0
+TF-IDF SVM,9,test,The hiring manager ignored my concerns and spoke over me.,-1,-1,0
+TF-IDF SVM,15,test,"I got stuck on the booking page, but support fixed it quickly.",1,1,0
+TF-IDF SVM,15,test,"I got stuck on the careers page, but support fixed it quickly.",1,1,0
+TF-IDF SVM,16,test,The feedback on my work sample was specific and useful.,1,-1,1
+TF-IDF SVM,18,test,I received helpful advice about improving my writing task.,1,-1,1
+TF-IDF NN,15,test,I got stuck on the candidate portal and support never responded.,-1,1,1
+TF-IDF NN,18,test,I never received the promised advice about improving my coding exercise.,-1,1,1
+TF-IDF NN,15,test,"I got stuck on the candidate portal, but support fixed it quickly.",1,1,0
+TF-IDF NN,9,test,The team lead ignored my concerns and spoke over me.,-1,-1,0
+TF-IDF NN,2,test,The questions in the phone screen were unfair and confusing.,-1,-1,0
+TF-IDF NN,16,test,The feedback on my coding exercise was specific and useful.,1,1,0
+TF-IDF NN,15,test,I got stuck on the booking page and support never responded.,-1,-1,0
+TF-IDF NN,9,test,The team lead listened carefully and treated me with respect.,1,-1,1
+TF-IDF NN,18,test,I received helpful advice about improving my case study.,1,-1,1
+TF-IDF NN,8,test,I was frustrated by how poorly the interviewer explained the process.,-1,-1,0
+TF-IDF NN,18,test,I never received the promised advice about improving my case study.,-1,-1,0
+TF-IDF NN,16,test,The feedback on my case study was specific and useful.,1,-1,1
+TF-IDF NN,18,test,I never received the promised advice about improving my writing task.,-1,1,1
+TF-IDF NN,16,test,The feedback on my presentation was vague and useless.,-1,-1,0
+TF-IDF NN,16,test,The feedback on my work sample was vague and useless.,-1,-1,0
+TF-IDF NN,16,test,The feedback on my writing task was specific and useful.,1,-1,1
+TF-IDF NN,9,test,The coordinator ignored my concerns and spoke over me.,-1,-1,0
+TF-IDF NN,18,test,I never received the promised advice about improving my presentation.,-1,-1,0
+TF-IDF NN,15,test,I got stuck on the careers page and support never responded.,-1,-1,0
+TF-IDF NN,2,test,The questions in the phone screen were fair and relevant.,1,1,0
+TF-IDF NN,8,test,I appreciated how clearly the coordinator explained the process.,1,1,0
+TF-IDF NN,8,test,I appreciated how clearly the hiring manager explained the process.,1,1,0
+TF-IDF NN,18,test,I received helpful advice about improving my work sample.,1,-1,1
+TF-IDF NN,8,test,I appreciated how clearly the interviewer explained the process.,1,1,0
+TF-IDF NN,16,test,The feedback on my coding exercise was vague and useless.,-1,1,1
+TF-IDF NN,2,test,The questions in the technical interview were fair and relevant.,1,-1,1
+TF-IDF NN,8,test,I was frustrated by how poorly the coordinator explained the process.,-1,-1,0
+TF-IDF NN,16,test,The feedback on my case study was vague and useless.,-1,-1,0
+TF-IDF NN,2,test,The questions in the panel interview were fair and relevant.,1,-1,1
+TF-IDF NN,15,test,"I got stuck on the application form, but support fixed it quickly.",1,1,0
+TF-IDF NN,2,test,The questions in the video interview were unfair and confusing.,-1,-1,0
+TF-IDF NN,18,test,I received helpful advice about improving my presentation.,1,-1,1
+TF-IDF NN,2,test,The questions in the panel interview were unfair and confusing.,-1,-1,0
+TF-IDF NN,15,test,I got stuck on the assessment site and support never responded.,-1,-1,0
+TF-IDF NN,15,test,"I got stuck on the assessment site, but support fixed it quickly.",1,1,0
+TF-IDF NN,2,test,The questions in the final meeting were unfair and confusing.,-1,-1,0
+TF-IDF NN,2,test,The questions in the technical interview were unfair and confusing.,-1,-1,0
+TF-IDF NN,2,test,The questions in the video interview were fair and relevant.,1,-1,1
+TF-IDF NN,15,test,I got stuck on the application form and support never responded.,-1,1,1
+TF-IDF NN,9,test,The interviewer listened carefully and treated me with respect.,1,-1,1
+TF-IDF NN,18,test,I never received the promised advice about improving my work sample.,-1,1,1
+TF-IDF NN,8,test,I was frustrated by how poorly the team lead explained the process.,-1,-1,0
+TF-IDF NN,9,test,The coordinator listened carefully and treated me with respect.,1,-1,1
+TF-IDF NN,16,test,The feedback on my writing task was vague and useless.,-1,-1,0
+TF-IDF NN,9,test,The hiring manager listened carefully and treated me with respect.,1,-1,1
+TF-IDF NN,16,test,The feedback on my presentation was specific and useful.,1,-1,1
+TF-IDF NN,9,test,The recruiter listened carefully and treated me with respect.,1,1,0
+TF-IDF NN,18,test,I received helpful advice about improving my coding exercise.,1,-1,1
+TF-IDF NN,9,test,The recruiter ignored my concerns and spoke over me.,-1,-1,0
+TF-IDF NN,8,test,I appreciated how clearly the team lead explained the process.,1,1,0
+TF-IDF NN,8,test,I appreciated how clearly the recruiter explained the process.,1,1,0
+TF-IDF NN,8,test,I was frustrated by how poorly the recruiter explained the process.,-1,-1,0
+TF-IDF NN,8,test,I was frustrated by how poorly the hiring manager explained the process.,-1,-1,0
+TF-IDF NN,2,test,The questions in the final meeting were fair and relevant.,1,1,0
+TF-IDF NN,9,test,The interviewer ignored my concerns and spoke over me.,-1,-1,0
+TF-IDF NN,9,test,The hiring manager ignored my concerns and spoke over me.,-1,-1,0
+TF-IDF NN,15,test,"I got stuck on the booking page, but support fixed it quickly.",1,1,0
+TF-IDF NN,15,test,"I got stuck on the careers page, but support fixed it quickly.",1,-1,1
+TF-IDF NN,16,test,The feedback on my work sample was specific and useful.,1,-1,1
+TF-IDF NN,18,test,I received helpful advice about improving my writing task.,1,-1,1
+Word2Vec SVM,15,test,I got stuck on the candidate portal and support never responded.,-1,-1,0
+Word2Vec SVM,18,test,I never received the promised advice about improving my coding exercise.,-1,-1,0
+Word2Vec SVM,15,test,"I got stuck on the candidate portal, but support fixed it quickly.",1,-1,1
+Word2Vec SVM,9,test,The team lead ignored my concerns and spoke over me.,-1,-1,0
+Word2Vec SVM,2,test,The questions in the phone screen were unfair and confusing.,-1,-1,0
+Word2Vec SVM,16,test,The feedback on my coding exercise was specific and useful.,1,-1,1
+Word2Vec SVM,15,test,I got stuck on the booking page and support never responded.,-1,-1,0
+Word2Vec SVM,9,test,The team lead listened carefully and treated me with respect.,1,1,0
+Word2Vec SVM,18,test,I received helpful advice about improving my case study.,1,-1,1
+Word2Vec SVM,8,test,I was frustrated by how poorly the interviewer explained the process.,-1,-1,0
+Word2Vec SVM,18,test,I never received the promised advice about improving my case study.,-1,-1,0
+Word2Vec SVM,16,test,The feedback on my case study was specific and useful.,1,-1,1
+Word2Vec SVM,18,test,I never received the promised advice about improving my writing task.,-1,-1,0
+Word2Vec SVM,16,test,The feedback on my presentation was vague and useless.,-1,-1,0
+Word2Vec SVM,16,test,The feedback on my work sample was vague and useless.,-1,-1,0
+Word2Vec SVM,16,test,The feedback on my writing task was specific and useful.,1,-1,1
+Word2Vec SVM,9,test,The coordinator ignored my concerns and spoke over me.,-1,-1,0
+Word2Vec SVM,18,test,I never received the promised advice about improving my presentation.,-1,-1,0
+Word2Vec SVM,15,test,I got stuck on the careers page and support never responded.,-1,-1,0
+Word2Vec SVM,2,test,The questions in the phone screen were fair and relevant.,1,-1,1
+Word2Vec SVM,8,test,I appreciated how clearly the coordinator explained the process.,1,-1,1
+Word2Vec SVM,8,test,I appreciated how clearly the hiring manager explained the process.,1,-1,1
+Word2Vec SVM,18,test,I received helpful advice about improving my work sample.,1,-1,1
+Word2Vec SVM,8,test,I appreciated how clearly the interviewer explained the process.,1,-1,1
+Word2Vec SVM,16,test,The feedback on my coding exercise was vague and useless.,-1,-1,0
+Word2Vec SVM,2,test,The questions in the technical interview were fair and relevant.,1,-1,1
+Word2Vec SVM,8,test,I was frustrated by how poorly the coordinator explained the process.,-1,-1,0
+Word2Vec SVM,16,test,The feedback on my case study was vague and useless.,-1,-1,0
+Word2Vec SVM,2,test,The questions in the panel interview were fair and relevant.,1,-1,1
+Word2Vec SVM,15,test,"I got stuck on the application form, but support fixed it quickly.",1,-1,1
+Word2Vec SVM,2,test,The questions in the video interview were unfair and confusing.,-1,-1,0
+Word2Vec SVM,18,test,I received helpful advice about improving my presentation.,1,-1,1
+Word2Vec SVM,2,test,The questions in the panel interview were unfair and confusing.,-1,-1,0
+Word2Vec SVM,15,test,I got stuck on the assessment site and support never responded.,-1,-1,0
+Word2Vec SVM,15,test,"I got stuck on the assessment site, but support fixed it quickly.",1,-1,1
+Word2Vec SVM,2,test,The questions in the final meeting were unfair and confusing.,-1,-1,0
+Word2Vec SVM,2,test,The questions in the technical interview were unfair and confusing.,-1,-1,0
+Word2Vec SVM,2,test,The questions in the video interview were fair and relevant.,1,-1,1
+Word2Vec SVM,15,test,I got stuck on the application form and support never responded.,-1,-1,0
+Word2Vec SVM,9,test,The interviewer listened carefully and treated me with respect.,1,1,0
+Word2Vec SVM,18,test,I never received the promised advice about improving my work sample.,-1,-1,0
+Word2Vec SVM,8,test,I was frustrated by how poorly the team lead explained the process.,-1,-1,0
+Word2Vec SVM,9,test,The coordinator listened carefully and treated me with respect.,1,1,0
+Word2Vec SVM,16,test,The feedback on my writing task was vague and useless.,-1,-1,0
+Word2Vec SVM,9,test,The hiring manager listened carefully and treated me with respect.,1,1,0
+Word2Vec SVM,16,test,The feedback on my presentation was specific and useful.,1,-1,1
+Word2Vec SVM,9,test,The recruiter listened carefully and treated me with respect.,1,1,0
+Word2Vec SVM,18,test,I received helpful advice about improving my coding exercise.,1,-1,1
+Word2Vec SVM,9,test,The recruiter ignored my concerns and spoke over me.,-1,-1,0
+Word2Vec SVM,8,test,I appreciated how clearly the team lead explained the process.,1,1,0
+Word2Vec SVM,8,test,I appreciated how clearly the recruiter explained the process.,1,-1,1
+Word2Vec SVM,8,test,I was frustrated by how poorly the recruiter explained the process.,-1,-1,0
+Word2Vec SVM,8,test,I was frustrated by how poorly the hiring manager explained the process.,-1,-1,0
+Word2Vec SVM,2,test,The questions in the final meeting were fair and relevant.,1,-1,1
+Word2Vec SVM,9,test,The interviewer ignored my concerns and spoke over me.,-1,-1,0
+Word2Vec SVM,9,test,The hiring manager ignored my concerns and spoke over me.,-1,-1,0
+Word2Vec SVM,15,test,"I got stuck on the booking page, but support fixed it quickly.",1,-1,1
+Word2Vec SVM,15,test,"I got stuck on the careers page, but support fixed it quickly.",1,-1,1
+Word2Vec SVM,16,test,The feedback on my work sample was specific and useful.,1,-1,1
+Word2Vec SVM,18,test,I received helpful advice about improving my writing task.,1,-1,1
+Word2Vec NN,15,test,I got stuck on the candidate portal and support never responded.,-1,-1,0
+Word2Vec NN,18,test,I never received the promised advice about improving my coding exercise.,-1,1,1
+Word2Vec NN,15,test,"I got stuck on the candidate portal, but support fixed it quickly.",1,1,0
+Word2Vec NN,9,test,The team lead ignored my concerns and spoke over me.,-1,-1,0
+Word2Vec NN,2,test,The questions in the phone screen were unfair and confusing.,-1,-1,0
+Word2Vec NN,16,test,The feedback on my coding exercise was specific and useful.,1,-1,1
+Word2Vec NN,15,test,I got stuck on the booking page and support never responded.,-1,-1,0
+Word2Vec NN,9,test,The team lead listened carefully and treated me with respect.,1,-1,1
+Word2Vec NN,18,test,I received helpful advice about improving my case study.,1,1,0
+Word2Vec NN,8,test,I was frustrated by how poorly the interviewer explained the process.,-1,1,1
+Word2Vec NN,18,test,I never received the promised advice about improving my case study.,-1,1,1
+Word2Vec NN,16,test,The feedback on my case study was specific and useful.,1,-1,1
+Word2Vec NN,18,test,I never received the promised advice about improving my writing task.,-1,1,1
+Word2Vec NN,16,test,The feedback on my presentation was vague and useless.,-1,-1,0
+Word2Vec NN,16,test,The feedback on my work sample was vague and useless.,-1,-1,0
+Word2Vec NN,16,test,The feedback on my writing task was specific and useful.,1,-1,1
+Word2Vec NN,9,test,The coordinator ignored my concerns and spoke over me.,-1,-1,0
+Word2Vec NN,18,test,I never received the promised advice about improving my presentation.,-1,1,1
+Word2Vec NN,15,test,I got stuck on the careers page and support never responded.,-1,-1,0
+Word2Vec NN,2,test,The questions in the phone screen were fair and relevant.,1,-1,1
+Word2Vec NN,8,test,I appreciated how clearly the coordinator explained the process.,1,1,0
+Word2Vec NN,8,test,I appreciated how clearly the hiring manager explained the process.,1,1,0
+Word2Vec NN,18,test,I received helpful advice about improving my work sample.,1,1,0
+Word2Vec NN,8,test,I appreciated how clearly the interviewer explained the process.,1,1,0
+Word2Vec NN,16,test,The feedback on my coding exercise was vague and useless.,-1,-1,0
+Word2Vec NN,2,test,The questions in the technical interview were fair and relevant.,1,-1,1
+Word2Vec NN,8,test,I was frustrated by how poorly the coordinator explained the process.,-1,1,1
+Word2Vec NN,16,test,The feedback on my case study was vague and useless.,-1,-1,0
+Word2Vec NN,2,test,The questions in the panel interview were fair and relevant.,1,-1,1
+Word2Vec NN,15,test,"I got stuck on the application form, but support fixed it quickly.",1,-1,1
+Word2Vec NN,2,test,The questions in the video interview were unfair and confusing.,-1,-1,0
+Word2Vec NN,18,test,I received helpful advice about improving my presentation.,1,1,0
+Word2Vec NN,2,test,The questions in the panel interview were unfair and confusing.,-1,-1,0
+Word2Vec NN,15,test,I got stuck on the assessment site and support never responded.,-1,-1,0
+Word2Vec NN,15,test,"I got stuck on the assessment site, but support fixed it quickly.",1,1,0
+Word2Vec NN,2,test,The questions in the final meeting were unfair and confusing.,-1,-1,0
+Word2Vec NN,2,test,The questions in the technical interview were unfair and confusing.,-1,-1,0
+Word2Vec NN,2,test,The questions in the video interview were fair and relevant.,1,-1,1
+Word2Vec NN,15,test,I got stuck on the application form and support never responded.,-1,-1,0
+Word2Vec NN,9,test,The interviewer listened carefully and treated me with respect.,1,-1,1
+Word2Vec NN,18,test,I never received the promised advice about improving my work sample.,-1,1,1
+Word2Vec NN,8,test,I was frustrated by how poorly the team lead explained the process.,-1,1,1
+Word2Vec NN,9,test,The coordinator listened carefully and treated me with respect.,1,-1,1
+Word2Vec NN,16,test,The feedback on my writing task was vague and useless.,-1,-1,0
+Word2Vec NN,9,test,The hiring manager listened carefully and treated me with respect.,1,-1,1
+Word2Vec NN,16,test,The feedback on my presentation was specific and useful.,1,-1,1
+Word2Vec NN,9,test,The recruiter listened carefully and treated me with respect.,1,-1,1
+Word2Vec NN,18,test,I received helpful advice about improving my coding exercise.,1,1,0
+Word2Vec NN,9,test,The recruiter ignored my concerns and spoke over me.,-1,-1,0
+Word2Vec NN,8,test,I appreciated how clearly the team lead explained the process.,1,1,0
+Word2Vec NN,8,test,I appreciated how clearly the recruiter explained the process.,1,1,0
+Word2Vec NN,8,test,I was frustrated by how poorly the recruiter explained the process.,-1,1,1
+Word2Vec NN,8,test,I was frustrated by how poorly the hiring manager explained the process.,-1,1,1
+Word2Vec NN,2,test,The questions in the final meeting were fair and relevant.,1,-1,1
+Word2Vec NN,9,test,The interviewer ignored my concerns and spoke over me.,-1,-1,0
+Word2Vec NN,9,test,The hiring manager ignored my concerns and spoke over me.,-1,-1,0
+Word2Vec NN,15,test,"I got stuck on the booking page, but support fixed it quickly.",1,-1,1
+Word2Vec NN,15,test,"I got stuck on the careers page, but support fixed it quickly.",1,-1,1
+Word2Vec NN,16,test,The feedback on my work sample was specific and useful.,1,-1,1
+Word2Vec NN,18,test,I received helpful advice about improving my writing task.,1,1,0
