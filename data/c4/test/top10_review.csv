@@ -1,0 +1,61 @@
+job_id,rank,candidate_id,expected,actual,word_rank,skill_rank,semantic,coverage,combined,matched,missing,diagnosis
+J1,1,C0682,ACCOUNTANT,ACCOUNTANT,3,2,0.9307031532547556,1.0,0.951492207278329,accounts receivable | cash flow | gaap | general ledger | journal entries | reconciliation,,Family match
+J1,2,C0584,ACCOUNTANT,ACCOUNTANT,2,4,0.9445281422527494,0.8333333333333334,0.9111696995769245,accounts receivable | cash flow | general ledger | journal entries | reconciliation,gaap,Family match
+J1,3,C0681,ACCOUNTANT,ACCOUNTANT,14,1,0.8584307226398982,1.0,0.9009015058479287,accounts receivable | cash flow | gaap | general ledger | journal entries | reconciliation,,Family match
+J1,4,C0602,ACCOUNTANT,ACCOUNTANT,1,8,0.9503337081379404,0.6666666666666666,0.8652335956965582,accounts receivable | cash flow | journal entries | reconciliation,gaap | general ledger,Family match
+J1,5,C0661,ACCOUNTANT,ACCOUNTANT,5,9,0.9115212135671189,0.6666666666666666,0.8380648494969831,accounts receivable | gaap | general ledger | reconciliation,cash flow | journal entries,Family match
+J1,6,C0653,ACCOUNTANT,ACCOUNTANT,18,5,0.8279523248302749,0.8333333333333334,0.8295666273811924,accounts receivable | cash flow | general ledger | journal entries | reconciliation,gaap,Family match
+J1,7,C0547,ACCOUNTANT,FINANCE,10,7,0.8831981838308498,0.6666666666666666,0.8182387286815949,cash flow | general ledger | journal entries | reconciliation,accounts receivable | gaap,Both components placed this CV in the top 10
+J1,8,C0504,ACCOUNTANT,FINANCE,19,3,0.8011018799778266,0.8333333333333334,0.8107713159844787,cash flow | gaap | general ledger | journal entries | reconciliation,accounts receivable,Skill coverage promoted this CV into the fused top 10
+J1,9,C0595,ACCOUNTANT,ACCOUNTANT,6,14,0.8991661953990273,0.5,0.7794163367793191,general ledger | journal entries | reconciliation,accounts receivable | cash flow | gaap,Family match
+J1,10,C0513,ACCOUNTANT,FINANCE,7,11,0.8938333387415678,0.5,0.7756833371190974,accounts receivable | journal entries | reconciliation,cash flow | gaap | general ledger,"Word2Vec alone retained this CV, skills alone did not"
+J2,1,C0466,FINANCE,FINANCE,2,2,0.9434936861732727,0.625,0.8479455803212909,audit | budgeting | excel | financial modeling | forecasting,financial analysis | staffing | teaching,Family match
+J2,2,C0561,FINANCE,FINANCE,1,9,0.974534692552249,0.5,0.8321742847865743,audit | budgeting | financial analysis | forecasting,excel | financial modeling | staffing | teaching,Family match
+J2,3,C0546,FINANCE,FINANCE,3,7,0.9269986224002668,0.5,0.7988990356801867,audit | budgeting | financial analysis | staffing,excel | financial modeling | forecasting | teaching,Family match
+J2,4,C0681,FINANCE,ACCOUNTANT,7,1,0.8064295106670405,0.75,0.7895006574669283,audit | budgeting | excel | financial analysis | financial modeling | forecasting,staffing | teaching,Both components placed this CV in the top 10
+J2,5,C0515,FINANCE,FINANCE,6,6,0.844733047149846,0.5,0.7413131330048922,budgeting | excel | financial analysis | forecasting,audit | financial modeling | staffing | teaching,Family match
+J2,6,C0496,FINANCE,FINANCE,4,18,0.8804818755666384,0.375,0.7288373128966469,audit | budgeting | forecasting,excel | financial analysis | financial modeling | staffing | teaching,Family match
+J2,7,C0455,FINANCE,FINANCE,5,17,0.8772739348934644,0.375,0.7265917544254251,audit | budgeting | forecasting,excel | financial analysis | financial modeling | staffing | teaching,Family match
+J2,8,C0598,FINANCE,ACCOUNTANT,9,11,0.7839855051130298,0.5,0.6987898535791208,budgeting | excel | financial analysis | financial modeling,audit | forecasting | staffing | teaching,"Word2Vec alone retained this CV, skills alone did not"
+J2,9,C0547,FINANCE,FINANCE,10,8,0.7709650370084635,0.5,0.6896755259059244,audit | budgeting | excel | forecasting,financial analysis | financial modeling | staffing | teaching,Family match
+J2,10,C0524,FINANCE,FINANCE,8,19,0.8050300197752864,0.375,0.6760210138427005,audit | excel | financial analysis,budgeting | financial modeling | forecasting | staffing | teaching,Family match
+J3,1,C0028,HR,HR,1,1,0.9492867073005533,1.0,0.9645006951103873,communication | employee relations | interviewing | recruitment | training,,Family match
+J3,2,C0053,HR,HR,6,3,0.8878191774858533,1.0,0.9214734242400973,communication | employee relations | interviewing | recruitment | training,,Family match
+J3,3,C0032,HR,HR,7,2,0.8679677523395031,1.0,0.9075774266376522,communication | employee relations | interviewing | recruitment | training,,Family match
+J3,4,C0025,HR,HR,3,6,0.9393099995766353,0.8,0.8975169997036447,employee relations | interviewing | recruitment | training,communication,Family match
+J3,5,C0061,HR,HR,4,7,0.9247413960571802,0.8,0.8873189772400261,communication | employee relations | interviewing | training,recruitment,Family match
+J3,6,C0086,HR,HR,5,8,0.9042634058188507,0.8,0.8729843840731955,employee relations | interviewing | recruitment | training,communication,Family match
+J3,7,C0071,HR,HR,2,13,0.9424258437863473,0.6,0.8396980906504431,communication | employee relations | training,interviewing | recruitment,Family match
+J3,8,C0056,HR,HR,13,4,0.7593558678007201,1.0,0.831549107460504,communication | employee relations | interviewing | recruitment | training,,Family match
+J3,9,C0017,HR,HR,8,5,0.8042069731479734,0.8,0.8029448812035813,communication | employee relations | interviewing | training,recruitment,Family match
+J3,10,C0336,HR,SALES,9,11,0.7778134788146263,0.8,0.7844694351702384,communication | employee relations | interviewing | training,recruitment,"Word2Vec alone retained this CV, skills alone did not"
+J4,1,C0169,INFORMATION-TECHNOLOGY,INFORMATION-TECHNOLOGY,5,2,0.8506042530388055,0.8,0.835422977127164,desktop support | training | troubleshooting | windows,outlook,Family match
+J4,2,C0183,INFORMATION-TECHNOLOGY,INFORMATION-TECHNOLOGY,2,3,0.8647654749546781,0.6,0.7853358324682748,training | troubleshooting | windows,desktop support | outlook,Family match
+J4,3,C0228,INFORMATION-TECHNOLOGY,INFORMATION-TECHNOLOGY,4,5,0.8623896499253756,0.6,0.7836727549477629,training | troubleshooting | windows,desktop support | outlook,Family match
+J4,4,C0151,INFORMATION-TECHNOLOGY,INFORMATION-TECHNOLOGY,9,1,0.7410139715152283,0.8,0.7587097800606599,outlook | training | troubleshooting | windows,desktop support,Family match
+J4,5,C0149,INFORMATION-TECHNOLOGY,INFORMATION-TECHNOLOGY,3,17,0.8639741649745443,0.4,0.724781915482181,training | troubleshooting,desktop support | outlook | windows,Family match
+J4,6,C0112,INFORMATION-TECHNOLOGY,INFORMATION-TECHNOLOGY,6,15,0.8159477727002635,0.4,0.6911634408901844,training | troubleshooting,desktop support | outlook | windows,Family match
+J4,7,C0220,INFORMATION-TECHNOLOGY,INFORMATION-TECHNOLOGY,7,19,0.8086186675982074,0.4,0.6860330673187451,training | windows,desktop support | outlook | troubleshooting,Family match
+J4,8,C0202,INFORMATION-TECHNOLOGY,INFORMATION-TECHNOLOGY,1,42,0.8702950432909466,0.2,0.6692065303036626,troubleshooting,desktop support | outlook | training | windows,Family match
+J4,9,C0141,INFORMATION-TECHNOLOGY,INFORMATION-TECHNOLOGY,10,16,0.7229534220352727,0.4,0.6260673954246908,training | windows,desktop support | outlook | troubleshooting,Family match
+J4,10,C0208,INFORMATION-TECHNOLOGY,INFORMATION-TECHNOLOGY,13,18,0.6939141416197621,0.4,0.6057398991338334,troubleshooting | windows,desktop support | outlook | training,Family match
+J5,1,C0435,SALES,SALES,10,9,0.8263066472568519,0.6666666666666666,0.7784146530797962,communication | presentation,direct sales,Family match
+J5,2,C0394,SALES,SALES,1,49,0.9531670262674761,0.3333333333333333,0.7672169183872332,communication,direct sales | presentation,Family match
+J5,3,C0363,SALES,SALES,12,8,0.8076313141722538,0.6666666666666666,0.7653419199205775,communication | presentation,direct sales,Family match
+J5,4,C0418,SALES,SALES,2,50,0.9499051305503021,0.3333333333333333,0.7649335913852114,communication,direct sales | presentation,Family match
+J5,5,C0373,SALES,SALES,4,46,0.9265259850200036,0.3333333333333333,0.7485681895140025,communication,direct sales | presentation,Family match
+J5,6,C0382,SALES,SALES,5,48,0.9230275209596871,0.3333333333333333,0.7461192646717809,communication,direct sales | presentation,Family match
+J5,7,C0566,SALES,FINANCE,13,14,0.7732921729499727,0.6666666666666666,0.7413045210649809,communication | presentation,direct sales,Combined moderate scores promoted this CV into the top 10
+J5,8,C0438,SALES,SALES,7,51,0.8682303404558982,0.3333333333333333,0.7077612383191286,communication,direct sales | presentation,Family match
+J5,9,C0445,SALES,SALES,14,10,0.7245103641037032,0.6666666666666666,0.7071572548725922,communication | presentation,direct sales,Family match
+J5,10,C0477,SALES,FINANCE,8,56,0.86264085549446,0.3333333333333333,0.7038485988461219,presentation,communication | direct sales,"Word2Vec alone retained this CV, skills alone did not"
+J6,1,C0240,TEACHER,TEACHER,1,1,0.9784586373692274,0.6666666666666666,0.8849210461584591,communication | curriculum | mathematics | teaching,reading | writing,Family match
+J6,2,C0284,TEACHER,TEACHER,2,5,0.9713010874139436,0.5,0.8299107611897605,curriculum | mathematics | teaching,communication | reading | writing,Family match
+J6,3,C0304,TEACHER,TEACHER,3,7,0.9609903492865363,0.5,0.8226932445005753,communication | reading | teaching,curriculum | mathematics | writing,Family match
+J6,4,C0322,TEACHER,TEACHER,5,9,0.9551695605436192,0.5,0.8186186923805334,curriculum | reading | teaching,communication | mathematics | writing,Family match
+J6,5,C0320,TEACHER,TEACHER,7,8,0.94314392871033,0.5,0.810200750097231,curriculum | mathematics | teaching,communication | reading | writing,Family match
+J6,6,C0289,TEACHER,TEACHER,8,6,0.937933283003157,0.5,0.8065532981022099,communication | mathematics | teaching,curriculum | reading | writing,Family match
+J6,7,C0282,TEACHER,TEACHER,13,4,0.893656932046997,0.5,0.7755598524328979,curriculum | reading | writing,communication | mathematics | teaching,Family match
+J6,8,C0262,TEACHER,TEACHER,14,3,0.8905790329171076,0.5,0.7734053230419753,communication | curriculum | teaching,mathematics | reading | writing,Family match
+J6,9,C0294,TEACHER,TEACHER,4,13,0.9602812927021664,0.3333333333333333,0.7721969048915165,curriculum | teaching,communication | mathematics | reading | writing,Family match
+J6,10,C0291,TEACHER,TEACHER,6,12,0.9523510112119752,0.3333333333333333,0.7666457078483826,curriculum | teaching,communication | mathematics | reading | writing,Family match
