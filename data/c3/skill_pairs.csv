@@ -1,0 +1,121 @@
+left,right,label
+SQL,Structured Query Language,1
+networking,netwroking,1
+customer service,customer retention,0
+teaching,teach,1
+negotiation,negotiations,1
+GAAP,GAAS,0
+negotiation,negotiator,0
+help desk,desktop support,0
+business development,business developmnt,1
+literacy,numeracy,0
+financial modeling,financial reporting,0
+Active Directory,Azure Active Directory,0
+Salesforce,Sales Force,1
+general ledger,general ledgr,1
+C++,C#,0
+HRIS,HR information system,1
+DNS,domain name system,1
+business development,business analysis,0
+variance analysis,scenario analysis,0
+interviewing,interview,1
+SQL,MySQL,0
+employee relations,public relations,0
+presentation,presentations,1
+literacy,litercy,1
+sklearn,skimage,0
+Python,PyCharm,0
+Active Directory,Active Direcotry,1
+performance review,performance appraisal,1
+Excel,Excell,1
+VPN,virtual private network,1
+Postgres,PostGIS,0
+pivot tables,PivotTable,1
+audit,auditor,0
+variance analysis,variance analyses,1
+staffing,staffingg,1
+journal entry,data entry,0
+staffing,staff training,0
+accounts payable,account payable,1
+employee relations,employee relation,1
+journal entry,journal entries,1
+recruitment,retention,0
+cash flow,cash management,0
+PowerShell,Power Shell,1
+Python,Pythn,1
+HRIS,HR,0
+onboarding,offboarding,0
+Python,Cython,0
+audit,auditing,1
+presentation,representation,0
+classroom management,classroom managment,1
+Excel,Microsoft Excel,1
+sklearn,scikit learn,1
+payroll,payrol,1
+CRM,customer relationship management,1
+.NET,dotnet,1
+financial analysis,financial analyst,0
+reading,readng,1
+balance sheet,balance sheets,1
+Py,Python,1
+pricing,printing,0
+Windows,Microsoft Windows,1
+Windows,Windows Server,0
+reconciliation,reconcilation,1
+financial modeling,financial modelling,1
+reconciliation,recruitment,0
+MySQL,My SQL,1
+Linux,Linus,1
+JavaScript,Java Script,1
+recruitment,recruiting,1
+scikit-learn,SciPy,0
+general ledger,sales ledger,0
+forecasting,forecast,1
+forecasting,budgeting,0
+Java,JavaScript,0
+financial analysis,finance analysis,1
+direct sales,indirect sales,0
+special education,special ed,1
+reading,writing,0
+direct sales,direct sale,1
+.NET,ASP.NET,0
+networking,network security,0
+balance sheet,cash flow,0
+lesson planning,lesson plan,1
+Postgres,PostgreSQL,1
+Python,Python3,1
+teaching,coaching,0
+lesson planning,project planning,0
+payroll,payment,0
+classroom management,classroom assistant,0
+pivot tables,data tables,0
+mathematics,statistics,0
+Salesforce,sales,0
+DNS,DHCP,0
+CRM,ERP,0
+Excel,Access,0
+performance review,performance testing,0
+pricing,pricng,1
+PowerShell,PowerPoint,0
+onboarding,on-boarding,1
+QuickBooks,QuickBase,0
+Excel,Excel VBA,
+mathematics,math,
+communication,telecommunication,
+scikit-learn,sklearn,
+cash flow,cashflow,
+Linux,Unix,
+MySQL,PostgreSQL,
+interviewing,interview scheduling,
+special education,physical education,
+help desk,helpdesk,
+Java,Jvaa,
+communication,comunication,
+C++,CPP,
+QuickBooks,Quick Books,
+GAAP,Generally Accepted Accounting Principles,
+accounts payable,accounts receivable,
+customer service,customer support,
+Py,PyTorch,
+JavaScript,JS,
+VPN,VPC,

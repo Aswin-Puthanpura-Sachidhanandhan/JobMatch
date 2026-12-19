@@ -1,0 +1,101 @@
+left,right,label,edit,trigram,prediction,error
+SQL,Structured Query Language,1,0.12,0.0,1,0
+networking,netwroking,1,0.8,0.4286,1,0
+customer service,customer retention,0,0.6111,0.3077,0,0
+teaching,teach,1,0.625,0.4444,1,0
+negotiation,negotiations,1,0.9167,0.7692,1,0
+GAAP,GAAS,0,0.75,0.3333,0,0
+negotiation,negotiator,0,0.8182,0.5,1,1
+help desk,desktop support,0,0.2,0.0909,0,0
+business development,business developmnt,1,0.95,0.7727,1,0
+literacy,numeracy,0,0.625,0.3333,0,0
+financial modeling,financial reporting,0,0.6842,0.4231,0,0
+Active Directory,Azure Active Directory,0,0.7273,0.6522,0,0
+Salesforce,Sales Force,1,0.9091,0.6154,1,0
+general ledger,general ledgr,1,0.9286,0.6875,1,0
+C++,C#,0,0.3333,0.0,0,0
+HRIS,HR information system,1,0.1905,0.0417,1,0
+DNS,domain name system,1,0.1667,0.0,1,0
+business development,business analysis,0,0.5,0.2759,0,0
+variance analysis,scenario analysis,0,0.5882,0.36,0,0
+interviewing,interview,1,0.75,0.6154,1,0
+SQL,MySQL,0,0.6,0.3333,0,0
+employee relations,public relations,0,0.6111,0.36,0,0
+presentation,presentations,1,0.9231,0.7857,1,0
+literacy,litercy,1,0.875,0.5,1,0
+sklearn,skimage,0,0.4286,0.0769,0,0
+Python,PyCharm,0,0.4286,0.0833,0,0
+Active Directory,Active Direcotry,1,0.875,0.6,1,0
+performance review,performance appraisal,1,0.619,0.3929,1,0
+Excel,Excell,1,0.8333,0.5714,1,0
+VPN,virtual private network,1,0.1304,0.0,1,0
+Postgres,PostGIS,0,0.75,0.3636,0,0
+pivot tables,PivotTable,1,0.8333,0.4667,1,0
+audit,auditor,0,0.7143,0.5,0,0
+variance analysis,variance analyses,1,0.9412,0.7,1,0
+staffing,staffingg,1,0.8889,0.7,1,0
+journal entry,data entry,0,0.5385,0.2778,0,0
+staffing,staff training,0,0.5714,0.375,0,0
+accounts payable,account payable,1,0.9375,0.7222,1,0
+employee relations,employee relation,1,0.9444,0.8421,1,0
+journal entry,journal entries,1,0.8,0.6471,1,0
+recruitment,retention,0,0.3636,0.1111,0,0
+cash flow,cash management,0,0.3333,0.2,0,0
+PowerShell,Power Shell,1,0.9091,0.6154,1,0
+Python,Pythn,1,0.8333,0.375,1,0
+HRIS,HR,0,0.5,0.2,0,0
+onboarding,offboarding,0,0.8182,0.5,1,1
+Python,Cython,0,0.8333,0.5,1,1
+audit,auditing,1,0.625,0.4444,1,0
+presentation,representation,0,0.8571,0.7333,1,1
+classroom management,classroom managment,1,0.95,0.7727,1,0
+Excel,Microsoft Excel,1,0.3333,0.25,1,0
+sklearn,scikit learn,1,0.5833,0.2667,1,0
+payroll,payrol,1,0.8571,0.625,1,0
+CRM,customer relationship management,1,0.0938,0.0,1,0
+.NET,dotnet,1,0.5,0.25,1,0
+financial analysis,financial analyst,0,0.8889,0.75,1,1
+reading,readng,1,0.8571,0.4444,1,0
+balance sheet,balance sheets,1,0.9286,0.8,1,0
+Py,Python,1,0.3333,0.1429,1,0
+pricing,printing,0,0.75,0.3636,0,0
+Windows,Microsoft Windows,1,0.4118,0.3333,1,0
+Windows,Windows Server,0,0.5,0.4,0,0
+reconciliation,reconcilation,1,0.9286,0.6875,1,0
+financial modeling,financial modelling,1,0.9474,0.85,1,0
+reconciliation,recruitment,0,0.3571,0.087,0,0
+MySQL,My SQL,1,0.8333,0.375,1,0
+Linux,Linus,1,0.8,0.4286,1,0
+JavaScript,Java Script,1,0.9091,0.6154,1,0
+recruitment,recruiting,1,0.7273,0.4,1,0
+scikit-learn,SciPy,0,0.25,0.1333,0,0
+general ledger,sales ledger,0,0.5714,0.3,0,0
+forecasting,forecast,1,0.7273,0.5833,1,0
+forecasting,budgeting,0,0.3636,0.1765,0,0
+Java,JavaScript,0,0.4,0.2727,0,0
+financial analysis,finance analysis,1,0.8333,0.619,1,0
+direct sales,indirect sales,0,0.8571,0.7333,1,1
+special education,special ed,1,0.5882,0.5,0,1
+reading,writing,0,0.4286,0.1667,0,0
+direct sales,direct sale,1,0.9167,0.7692,1,0
+.NET,ASP.NET,0,0.4286,0.2222,0,0
+networking,network security,0,0.5,0.3,0,0
+balance sheet,cash flow,0,0.1538,0.0,0,0
+lesson planning,lesson plan,1,0.7333,0.625,1,0
+Postgres,PostgreSQL,1,0.8,0.6364,1,0
+Python,Python3,1,0.8571,0.625,1,0
+teaching,coaching,0,0.75,0.4545,0,0
+lesson planning,project planning,0,0.5625,0.3478,0,0
+payroll,payment,0,0.4286,0.1667,0,0
+classroom management,classroom assistant,0,0.65,0.3571,0,0
+pivot tables,data tables,0,0.5833,0.3529,0,0
+mathematics,statistics,0,0.4545,0.25,0,0
+Salesforce,sales,0,0.5,0.3636,0,0
+DNS,DHCP,0,0.25,0.0,0,0
+CRM,ERP,0,0.3333,0.0,0,0
+Excel,Access,0,0.3333,0.0,0,0
+performance review,performance testing,0,0.7368,0.4231,0,0
+pricing,pricng,1,0.8571,0.4444,1,0
+PowerShell,PowerPoint,0,0.5,0.25,0,0
+onboarding,on-boarding,1,0.9091,0.6154,1,0
+QuickBooks,QuickBase,0,0.6,0.3571,0,0
