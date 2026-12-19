@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "hidden": 32,
+  "batch": 64,
+  "lr": 0.05,
+  "epochs": 44,
+  "max_epochs": 80,
+  "gradient_error": 7.070510843476541e-12,
+  "threshold": 0.5,
+  "search_run_training_seconds": 0.19070157899932383
+}
